@@ -1,0 +1,111 @@
+{
+  "item": {
+    "id": "com.whitebearovo.mahiru",
+    "restype": "quick_app",
+    "name": "关于我在无意间被隔壁的天使变成废柴这件事 Memorial Vacation",
+    "description": "《邻家天使：Memorial Vacation》是一款面向 Xiaomi Vela 穿戴设备打造的原生视觉小说快应用，让你抬腕即可重温周、真昼、千岁与树四人的冲绳夏日物语。\n\n本作完整收录 163 章简体中文剧情，涵盖序章与 4 条角色专属路线，保留 74 处分支选项及好感度条件判定。内置 62 张背景、46 张事件 CG 与 24 款角色表情立绘，点击画面可随时切换纯图观赏模式。\n\n应用针对手环标准版跑道屏、Pro 方屏及 Vela 圆形手表深度适配，采用分路线按需加载，整包仅 1.52 MB，轻巧流畅。支持自动存档、6 组手动存读档、对话回看、CG 鉴赏，以及字号、自动播放、震动与屏幕常亮设置，随时开启甜蜜阅读时光！",
+    "preview": [
+      "media/01_pro_home.png",
+      "media/02_pro_gameplay_amane.png",
+      "media/03_pro_gameplay_mahiru.png",
+      "media/04_pro_chapters.png",
+      "media/05_pro_menu.png",
+      "media/06_band10_home.png",
+      "media/07_band10_gameplay.png"
+    ],
+    "icon": "media/icon_512.webp",
+    "cover": "media/banner_3x2.webp",
+    "author": [
+      {
+        "name": "mahirusaikou",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mahiru.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
