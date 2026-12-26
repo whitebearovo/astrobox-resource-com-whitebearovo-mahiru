@@ -3,7 +3,7 @@
     "id": "com.whitebearovo.mahiru",
     "restype": "quick_app",
     "name": "关于我在无意间被隔壁的天使变成废柴这件事 Memorial Vacation",
-    "description": "《邻家天使：Memorial Vacation》是一款面向 Xiaomi Vela 穿戴设备打造的原生视觉小说快应用，让你抬腕即可重温周、真昼、千岁与树四人的冲绳夏日物语。\n\n本作完整收录 163 章简体中文剧情，涵盖序章与 4 条角色专属路线，保留 74 处分支选项及好感度条件判定。内置 62 张背景、46 张事件 CG 与 24 款角色表情立绘，点击画面可随时切换纯图观赏模式。\n\n应用针对手环标准版跑道屏、Pro 方屏及 Vela 圆形手表深度适配，采用分路线按需加载，整包仅 1.52 MB，轻巧流畅。支持自动存档、6 组手动存读档、对话回看、CG 鉴赏，以及字号、自动播放、震动与屏幕常亮设置，随时开启甜蜜阅读时光！",
+    "description": "本作是《关于我在无意间被隔壁的天使变成废柴这件事》IP首款改编游戏，故事聚焦男女主确立恋爱关系后的首个暑假，两人因抽中冲绳旅行大奖开启结伴出游。\n游戏融入实景冲绳地标，写实画风营造沉浸式出游氛围，同时搭载多分支剧情系统，玩家可选择四人各自规划的旅行方案，不同路线会解锁专属场景与剧情桥段。",
     "preview": [
       "media/01_pro_home.png",
       "media/02_pro_gameplay_amane.png",
@@ -15,7 +15,7 @@
       "media/copyright_notice.webp"
     ],
     "icon": "media/icon_512.webp",
-    "cover": "media/banner_3x2.webp",
+    "cover": "media/test2.png",
     "author": [
       {
         "name": "mahirusaikou",
